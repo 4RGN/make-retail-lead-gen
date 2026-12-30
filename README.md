@@ -23,3 +23,15 @@ What broke and how I fixed it
 Safeguards
 
 Nothing is sent automatically. Check data protection and cold email rules before outreach. No keys or personal data belong in this repository.
+
+## Scenario
+![Make scenario](scenario.png)
+
+[Download the sanitised blueprint](blueprint.json). Add your own connections before running it.
+
+## Setup
+1. Import blueprint.json into Make.
+2. Connect Google Sheets, Apify, Anymail Finder and Anthropic Claude.
+3. Choose your spreadsheet, with "Input" and "Leads" tabs.
+4. Create a data store for duplicate checks.
+5. Create a data structure with text fields "gap" and "icebreaker" for the JSON step.
